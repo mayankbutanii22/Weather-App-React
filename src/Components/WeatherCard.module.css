@@ -1,0 +1,57 @@
+/* Weather Card */
+.card {
+display: flex;
+align-items: center;
+gap: 18px;
+padding: 18px;
+border-radius: 12px;
+background: linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.02));
+border: 1px solid rgba(255,255,255,0.03);
+backdrop-filter: blur(10px);
+box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+transition: 0.3s ease;
+}
+.card:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 25px rgba(0,0,0,0.35);
+}
+
+
+.left { flex: 1; }
+.location { font-size: 16px; font-weight: 600; color: var(--accent); }
+.temp { font-size: 48px; font-weight: 700; margin-top: 6px; }
+.desc { text-transform: capitalize; color: var(--muted); margin-top: 6px; }
+.metrics {
+margin-top: 12px;
+display: flex;
+gap: 16px;
+font-size: 14px;
+color: var(--muted);
+}
+
+
+.right {
+width: 140px;
+height: 140px;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+/* Tablet */
+
+@media (max-width: 768px) {
+.card { flex-direction: column; align-items: flex-start; }
+.right { width: 100px; height: 100px; margin-top: 10px; }
+.temp { font-size: 36px; }
+}
+
+/* Mobile */
+
+@media (max-width: 480px) {
+.temp { font-size: 28px; }
+.metrics { flex-direction: column; gap: 6px; font-size: 12px; }
+.right { width: 80px; height: 80px; }
+}
+
+
